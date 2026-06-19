@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37328.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calastone.TextFilter", "src\Calastone.TextFilter\Calastone.TextFilter.csproj", "{00C5D407-B735-4B98-9023-4A9A680D6A10}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calastone.TextFilter.Tests", "tests\Calastone.TextFilter.Tests\Calastone.TextFilter.Tests.csproj", "{0979B17A-42F6-4D8B-993C-1B7AE6B8A9EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00C5D407-B735-4B98-9023-4A9A680D6A10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00C5D407-B735-4B98-9023-4A9A680D6A10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00C5D407-B735-4B98-9023-4A9A680D6A10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00C5D407-B735-4B98-9023-4A9A680D6A10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0979B17A-42F6-4D8B-993C-1B7AE6B8A9EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0979B17A-42F6-4D8B-993C-1B7AE6B8A9EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0979B17A-42F6-4D8B-993C-1B7AE6B8A9EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0979B17A-42F6-4D8B-993C-1B7AE6B8A9EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C5CE96CC-9908-4AC7-AEF2-17630F244F92}
+	EndGlobalSection
+EndGlobal
